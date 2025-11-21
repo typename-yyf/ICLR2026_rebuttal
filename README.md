@@ -16,5 +16,5 @@
 <p align="center">
   <img src="./v-130m.PNG" alt="validation loss of GPT-2 130m" width="31%">
   <img src="./v-1p1B.PNG" alt="validation loss of GPT-2 1.1B" width="31%">
-  <img src="./v-8B.PNG" alt="validation loss of Llama 8B" width="31%">
+  <img src="./v-8B.png" alt="validation loss of Llama 8B" width="31%">
 </p>
